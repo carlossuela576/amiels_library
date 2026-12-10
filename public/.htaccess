@@ -1,0 +1,7 @@
+# For Apache (XAMPP) deployments: point the virtual host DocumentRoot at this /public folder.
+Options -Indexes
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [QSA,L]
+</IfModule>

@@ -1,0 +1,5 @@
+# Uploaded files are images re-encoded by the server. Never execute anything here.
+Options -Indexes -ExecCGI
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
